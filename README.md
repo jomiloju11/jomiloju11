@@ -1,16 +1,28 @@
 ## Hi there 👋
+I'm a recent Computer Science graduate passionate about the intersection of Web Development and Artificial Intelligence.
 
-<!--
-**jomiloju11/jomiloju11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```javascript
+const developer = {
+  name: "Oluwajomiloju Obafunmi",
+  age: 22,
+  education: "B.Sc. Computer Science",
+  code: ["HTML", "CSS", "JavaScript", "Python"],
+  currentFocus: "Transitioning into AI & Machine Learning",
+  
+  technologies: {
+    webDev: ["React", "Node.js", "Tailwind CSS"], // 
+    aiLearning: ["Python", "Pandas", "NumPy"],     // 
+  },
+  
+  interests: {
+    sports: "Basketball 🏀",
+    entertainment: "Movies & Cinema 🍿",
+    careerGoal: "Building AI-driven web applications"
+  },
+  
+  funFact: "I can debug code and sink a 3-pointer with equal precision."
+};
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+
 -->
